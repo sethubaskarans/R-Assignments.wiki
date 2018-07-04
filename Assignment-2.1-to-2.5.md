@@ -181,6 +181,24 @@ string within the vector to form a final single string and assigning it the obje
 > paste(y,collapse = "-")
 [1] "data-science-in-R-machine-learning-in-R"
 
+Assignment 2.5
+1. Get w and W States from USArrest Data Set
+
+
+
+2. Count Character of each row and prepare Histogram
+> foo <- function(df){ 
++ x <- as.character(df) 
++ sapply(strsplit(x, " "), function(s) sum(nchar(s))) 
++ } 
+> foo(df$w1) 
+ [1]  7  6  7  8 10  8 11  8  7  7  6  5  8  7  4  6  8  9  5  8 13  8  9 11  8  7  8
+[28]  6 12  9  9  7 13 11  4  8  6 12 11 13 11  9  5  4  7  8 10 12  9  7
+> Histvectors<-c(7,6, 7, 8, 10, 8,11, 8,7,7,6,5,8,7,4,6,8,9,5,8,13,8,9,11,8,7,8,6,12,9,9,7,13,11,4,8,6,12,11,13,11,9,5,4,7,8,10,12,9,7)
+> library(ggplot2)
+> hist(Histvectors)
+
+
 
 
 
